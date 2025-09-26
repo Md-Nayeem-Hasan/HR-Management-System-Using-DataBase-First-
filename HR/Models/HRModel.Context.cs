@@ -33,8 +33,8 @@ namespace HR.Models
         public virtual DbSet<AttendanceEntry> AttendanceEntries { get; set; }
         public virtual DbSet<LeaveEntry> LeaveEntries { get; set; }
         public virtual DbSet<Registation> Registations { get; set; }
-        public virtual DbSet<Login> Logins { get; set; }
         public virtual DbSet<Position> Positions { get; set; }
+        public virtual DbSet<Login> Logins { get; set; }
     
         public virtual int SaveEmployeeInformation(string name, string employeeEmail)
         {

@@ -26,5 +26,17 @@ namespace HR.Controllers
 
             return View();
         }
+
+
+        public ActionResult Login()
+        {
+            if (Session["UserEmail"] == null)
+            {
+                return RedirectToAction("Login", "Account");
+            }
+
+            return View();
+        }
+
     }
 }
